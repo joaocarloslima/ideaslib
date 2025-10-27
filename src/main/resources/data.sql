@@ -1,0 +1,10 @@
+INSERT INTO ideas (title, description, total_likes) VALUES ('App de Carona Solidária', 'Aplicativo para conectar pessoas que fazem o mesmo trajeto diário, promovendo economia e sustentabilidade', 0);
+INSERT INTO ideas (title, description, total_likes) VALUES ('Plataforma de Troca de Livros', 'Marketplace para trocar livros usados entre leitores da mesma região', 38);
+INSERT INTO ideas (title, description, total_likes) VALUES ('Sistema de Horta Comunitária', 'Plataforma para organizar e gerenciar hortas urbanas compartilhadas', 55);
+INSERT INTO ideas (title, description, total_likes) VALUES ('App de Receitas com IA', 'Aplicativo que sugere receitas baseadas nos ingredientes que você tem em casa', 67);
+INSERT INTO ideas (title, description, total_likes) VALUES ('Rede Social para Pets', 'Rede social exclusiva para donos de pets compartilharem momentos e dicas', 91);
+INSERT INTO ideas (title, description, total_likes) VALUES ('Plataforma de Mentoria Tech', 'Conectar desenvolvedores juniores com mentores experientes na área de tecnologia', 73);
+INSERT INTO ideas (title, description, total_likes) VALUES ('App de Doação de Alimentos', 'Sistema para conectar restaurantes e supermercados com instituições de caridade para doação de alimentos', 128);
+INSERT INTO ideas (title, description, total_likes) VALUES ('Gamificação de Estudos', 'Plataforma educacional que transforma o aprendizado em um jogo interativo e divertido', 85);
+INSERT INTO ideas (title, description, total_likes) VALUES ('Marketplace de Artesanato Local', 'E-commerce para artesãos locais venderem seus produtos com frete reduzido', 49);
+INSERT INTO ideas (title, description, total_likes) VALUES ('Sistema de Alerta de Vagas', 'Notificações em tempo real sobre vagas de estacionamento disponíveis na cidade', 62);
